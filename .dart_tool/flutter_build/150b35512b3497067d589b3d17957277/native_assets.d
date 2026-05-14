@@ -1,0 +1,1 @@
+ C:\\Users\\green\\Desktop\\Purna\ 2\\music_player\\.dart_tool\\flutter_build\\150b35512b3497067d589b3d17957277\\native_assets.yaml: 

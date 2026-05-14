@@ -1,0 +1,33 @@
+com.example.music_player.app-jetified-tracing-1.2.0-0 C:\Users\green\.gradle\caches\8.10\transforms\07f234003f32fc90ad9baf52ca2c4037\transformed\jetified-tracing-1.2.0\res
+com.example.music_player.app-lifecycle-viewmodel-2.7.0-1 C:\Users\green\.gradle\caches\8.10\transforms\0d4263d4ef00577c4fe1e1d812c5ed16\transformed\lifecycle-viewmodel-2.7.0\res
+com.example.music_player.app-lifecycle-runtime-2.7.0-2 C:\Users\green\.gradle\caches\8.10\transforms\215675a9de9a9e0fc3b198bafecefbb4\transformed\lifecycle-runtime-2.7.0\res
+com.example.music_player.app-jetified-startup-runtime-1.1.1-3 C:\Users\green\.gradle\caches\8.10\transforms\223bb0a287e686805161f1c32f93a4a9\transformed\jetified-startup-runtime-1.1.1\res
+com.example.music_player.app-jetified-media3-exoplayer-1.4.1-4 C:\Users\green\.gradle\caches\8.10\transforms\2eefd8d635be01d492a6d138e10f1366\transformed\jetified-media3-exoplayer-1.4.1\res
+com.example.music_player.app-lifecycle-livedata-2.7.0-5 C:\Users\green\.gradle\caches\8.10\transforms\3158679bc6b8299457ef11e544b2bdd2\transformed\lifecycle-livedata-2.7.0\res
+com.example.music_player.app-media-1.7.0-6 C:\Users\green\.gradle\caches\8.10\transforms\43f6d8b6e0e8bf8d972ed5dd7b2de8a9\transformed\media-1.7.0\res
+com.example.music_player.app-core-1.13.1-7 C:\Users\green\.gradle\caches\8.10\transforms\4dba7504635c4484809be7ddc33995cd\transformed\core-1.13.1\res
+com.example.music_player.app-jetified-activity-1.8.1-8 C:\Users\green\.gradle\caches\8.10\transforms\858375aa89f25713270082b71278a683\transformed\jetified-activity-1.8.1\res
+com.example.music_player.app-jetified-lifecycle-livedata-core-ktx-2.7.0-9 C:\Users\green\.gradle\caches\8.10\transforms\87f41fd9574a8593dcb2d32f9792a149\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\res
+com.example.music_player.app-jetified-profileinstaller-1.3.1-10 C:\Users\green\.gradle\caches\8.10\transforms\87f476199b42b99da771eface01827f9\transformed\jetified-profileinstaller-1.3.1\res
+com.example.music_player.app-jetified-core-1.0.0-11 C:\Users\green\.gradle\caches\8.10\transforms\9567337e0446f2d76b125d21075e8a4d\transformed\jetified-core-1.0.0\res
+com.example.music_player.app-jetified-annotation-experimental-1.4.0-12 C:\Users\green\.gradle\caches\8.10\transforms\a10028c21887dcadfbf105a2ba686daf\transformed\jetified-annotation-experimental-1.4.0\res
+com.example.music_player.app-core-runtime-2.2.0-13 C:\Users\green\.gradle\caches\8.10\transforms\ae15b2961fe38316385d96cab89981c3\transformed\core-runtime-2.2.0\res
+com.example.music_player.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-14 C:\Users\green\.gradle\caches\8.10\transforms\aedfd569bea37b02caabc7e4a4d9d40b\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\res
+com.example.music_player.app-jetified-window-1.2.0-15 C:\Users\green\.gradle\caches\8.10\transforms\c2f59208f9981c01fd01c54109530719\transformed\jetified-window-1.2.0\res
+com.example.music_player.app-jetified-window-java-1.2.0-16 C:\Users\green\.gradle\caches\8.10\transforms\d36dd0e8953832a2f202de8efae317a7\transformed\jetified-window-java-1.2.0\res
+com.example.music_player.app-jetified-lifecycle-process-2.7.0-17 C:\Users\green\.gradle\caches\8.10\transforms\d93a861ec8a10e336b74749596235258\transformed\jetified-lifecycle-process-2.7.0\res
+com.example.music_player.app-lifecycle-livedata-core-2.7.0-18 C:\Users\green\.gradle\caches\8.10\transforms\e736d64b433c45e973726028abb9ade0\transformed\lifecycle-livedata-core-2.7.0\res
+com.example.music_player.app-jetified-core-ktx-1.13.1-19 C:\Users\green\.gradle\caches\8.10\transforms\ec7839d155359e26d46ce495e7a9075b\transformed\jetified-core-ktx-1.13.1\res
+com.example.music_player.app-jetified-savedstate-1.2.1-20 C:\Users\green\.gradle\caches\8.10\transforms\f29c6ed957e093915c9c8806cc6cb042\transformed\jetified-savedstate-1.2.1\res
+com.example.music_player.app-fragment-1.7.1-21 C:\Users\green\.gradle\caches\8.10\transforms\fd6f2a3ce415904e4df12d034a8f841f\transformed\fragment-1.7.1\res
+com.example.music_player.app-debug-22 C:\Users\green\Desktop\Purna 2\music_player\android\app\src\debug\res
+com.example.music_player.app-main-23 C:\Users\green\Desktop\Purna 2\music_player\android\app\src\main\res
+com.example.music_player.app-pngs-24 C:\Users\green\Desktop\Purna 2\music_player\build\app\generated\res\pngs\debug
+com.example.music_player.app-resValues-25 C:\Users\green\Desktop\Purna 2\music_player\build\app\generated\res\resValues\debug
+com.example.music_player.app-packageDebugResources-26 C:\Users\green\Desktop\Purna 2\music_player\build\app\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.music_player.app-packageDebugResources-27 C:\Users\green\Desktop\Purna 2\music_player\build\app\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.music_player.app-debug-28 C:\Users\green\Desktop\Purna 2\music_player\build\app\intermediates\merged_res\debug\mergeDebugResources
+com.example.music_player.app-debug-29 C:\Users\green\Desktop\Purna 2\music_player\build\audio_session\intermediates\packaged_res\debug\packageDebugResources
+com.example.music_player.app-debug-30 C:\Users\green\Desktop\Purna 2\music_player\build\just_audio\intermediates\packaged_res\debug\packageDebugResources
+com.example.music_player.app-debug-31 C:\Users\green\Desktop\Purna 2\music_player\build\path_provider_android\intermediates\packaged_res\debug\packageDebugResources
+com.example.music_player.app-debug-32 C:\Users\green\Desktop\Purna 2\music_player\build\permission_handler_android\intermediates\packaged_res\debug\packageDebugResources
